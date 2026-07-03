@@ -9,8 +9,16 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-Wings.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-Wings.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		28557F6A83FC4313A3CE1549 /* SourceSerif4_400Regular_Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 74AFD157A7914AE1958DD275 /* SourceSerif4_400Regular_Italic.ttf */; };
+		3C9EFEF9C24E49B4B374FB17 /* Inter_400Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FD2E9A3C5081489B914C8FC5 /* Inter_400Regular.ttf */; };
+		7430AD59A07A4FEB174912B2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		7DC62B51345E4641A2B96ACB /* Inter_700Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 92FFD276ABF54AF4A2010366 /* Inter_700Bold.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8D34CAAC71FC4D079B67D454 /* Inter_600SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 602F6EE153E740F980446EDC /* Inter_600SemiBold.ttf */; };
+		AC37B056C1F3428AB8C13889 /* Inter_500Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4E1F6FE120E74D8BAC56163A /* Inter_500Medium.ttf */; };
+		E0C103F32EB74EAD988EA302 /* SourceSerif4_600SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4806AB580EC0429287CF6F26 /* SourceSerif4_600SemiBold.ttf */; };
+		F7EDE04669B5481EB61E466B /* SourceSerif4_700Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 846ACEAECFF14022A0EB1692 /* SourceSerif4_700Bold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,11 +27,18 @@
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Wings/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Wings/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-Wings.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Wings.debug.xcconfig"; path = "Target Support Files/Pods-Wings/Pods-Wings.debug.xcconfig"; sourceTree = "<group>"; };
+		4806AB580EC0429287CF6F26 /* SourceSerif4_600SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = SourceSerif4_600SemiBold.ttf; path = ../src/assets/fonts/SourceSerif4_600SemiBold.ttf; sourceTree = "<group>"; };
+		4E1F6FE120E74D8BAC56163A /* Inter_500Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = Inter_500Medium.ttf; path = ../src/assets/fonts/Inter_500Medium.ttf; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-Wings.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Wings.release.xcconfig"; path = "Target Support Files/Pods-Wings/Pods-Wings.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-Wings.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Wings.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		602F6EE153E740F980446EDC /* Inter_600SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = Inter_600SemiBold.ttf; path = ../src/assets/fonts/Inter_600SemiBold.ttf; sourceTree = "<group>"; };
+		74AFD157A7914AE1958DD275 /* SourceSerif4_400Regular_Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = SourceSerif4_400Regular_Italic.ttf; path = ../src/assets/fonts/SourceSerif4_400Regular_Italic.ttf; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Wings/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Wings/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		846ACEAECFF14022A0EB1692 /* SourceSerif4_700Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = SourceSerif4_700Bold.ttf; path = ../src/assets/fonts/SourceSerif4_700Bold.ttf; sourceTree = "<group>"; };
+		92FFD276ABF54AF4A2010366 /* Inter_700Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = Inter_700Bold.ttf; path = ../src/assets/fonts/Inter_700Bold.ttf; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		FD2E9A3C5081489B914C8FC5 /* Inter_400Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = Inter_400Regular.ttf; path = ../src/assets/fonts/Inter_400Regular.ttf; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +74,21 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		59A3ECD21A8848489BA814BA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				74AFD157A7914AE1958DD275 /* SourceSerif4_400Regular_Italic.ttf */,
+				846ACEAECFF14022A0EB1692 /* SourceSerif4_700Bold.ttf */,
+				602F6EE153E740F980446EDC /* Inter_600SemiBold.ttf */,
+				4E1F6FE120E74D8BAC56163A /* Inter_500Medium.ttf */,
+				FD2E9A3C5081489B914C8FC5 /* Inter_400Regular.ttf */,
+				92FFD276ABF54AF4A2010366 /* Inter_700Bold.ttf */,
+				4806AB580EC0429287CF6F26 /* SourceSerif4_600SemiBold.ttf */,
+			);
+			name = Resources;
+			path = "";
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -74,6 +104,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				59A3ECD21A8848489BA814BA /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -159,6 +190,14 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				7430AD59A07A4FEB174912B2 /* PrivacyInfo.xcprivacy in Resources */,
+				28557F6A83FC4313A3CE1549 /* SourceSerif4_400Regular_Italic.ttf in Resources */,
+				F7EDE04669B5481EB61E466B /* SourceSerif4_700Bold.ttf in Resources */,
+				8D34CAAC71FC4D079B67D454 /* Inter_600SemiBold.ttf in Resources */,
+				AC37B056C1F3428AB8C13889 /* Inter_500Medium.ttf in Resources */,
+				3C9EFEF9C24E49B4B374FB17 /* Inter_400Regular.ttf in Resources */,
+				7DC62B51345E4641A2B96ACB /* Inter_700Bold.ttf in Resources */,
+				E0C103F32EB74EAD988EA302 /* SourceSerif4_600SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,6 +297,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F685S338YJ;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = Wings/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
@@ -272,6 +312,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.sh.wings.app;
 				PRODUCT_NAME = Wings;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -288,6 +329,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F685S338YJ;
 				INFOPLIST_FILE = Wings/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -301,6 +343,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.sh.wings.app;
 				PRODUCT_NAME = Wings;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;
@@ -370,6 +413,10 @@
 				);
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -377,8 +424,14 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -435,6 +488,10 @@
 					"\"$(inherited)\"",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -442,8 +499,13 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				PODFILE_DIR = "$(SRCROOT)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
