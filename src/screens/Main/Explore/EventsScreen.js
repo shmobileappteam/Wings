@@ -18,45 +18,51 @@ const EventsScreen = ({ navigation }) => {
       <FilterChips filters={eventFilters} active={activeFilter} onChange={setActiveFilter} />
       <ScrollView contentContainerStyle={styles.list} showsVerticalScrollIndicator={false}>
         {events.map(event => (
-          <Pressable
-            key={event.id}
-            style={styles.card}
-            onPress={() => navigation.navigate('EventDetailScreen', { eventId: event.id })}>
-            <Image source={event.image} style={styles.image} resizeMode="cover" />
-            <View style={styles.content}>
-              <View style={styles.typeBadge}>
-                <Typography size={10} fFamily="interBold700" color={COLORS.primary}>
-                  {event.type.toUpperCase()}
+          <View key={event.id} style={styles.card}>
+            <Pressable
+              onPress={() => navigation.navigate('EventDetailScreen', { eventId: event.id })}>
+              <Image source={event.image} style={styles.image} resizeMode="cover" />
+              <View style={styles.content}>
+                <View style={styles.typeBadge}>
+                  <Typography size={10} fFamily="interBold700" color={COLORS.primary}>
+                    {event.type.toUpperCase()}
+                  </Typography>
+                </View>
+                <Typography fFamily="sourceSerifBold700" size={18} mT={8}>
+                  {event.title}
                 </Typography>
+                <View style={styles.metaRow}>
+                  <Calendar size={12} color={COLORS.mutedForeground} strokeWidth={2} />
+                  <Typography size={12} color={COLORS.mutedForeground} mL={6}>
+                    {event.date}, 2026 · 6:00 PM EST
+                  </Typography>
+                </View>
+                <View style={styles.metaRow}>
+                  <MapPin size={12} color={COLORS.mutedForeground} strokeWidth={2} />
+                  <Typography size={12} color={COLORS.mutedForeground} mL={6}>
+                    {event.city}
+                  </Typography>
+                </View>
+                <View style={styles.metaRow}>
+                  <Users size={12} color={COLORS.mutedForeground} strokeWidth={2} />
+                  <Typography size={12} color={COLORS.mutedForeground} mL={6}>
+                    {event.attendees} attending
+                  </Typography>
+                </View>
               </View>
-              <Typography fFamily="sourceSerifBold700" size={18} mT={8}>
-                {event.title}
-              </Typography>
-              <View style={styles.metaRow}>
-                <Calendar size={12} color={COLORS.mutedForeground} strokeWidth={2} />
-                <Typography size={12} color={COLORS.mutedForeground} mL={6}>
-                  {event.date}, 2026 · 6:00 PM EST
-                </Typography>
-              </View>
-              <View style={styles.metaRow}>
-                <MapPin size={12} color={COLORS.mutedForeground} strokeWidth={2} />
-                <Typography size={12} color={COLORS.mutedForeground} mL={6}>
-                  {event.city}
-                </Typography>
-              </View>
-              <View style={styles.metaRow}>
-                <Users size={12} color={COLORS.mutedForeground} strokeWidth={2} />
-                <Typography size={12} color={COLORS.mutedForeground} mL={6}>
-                  {event.attendees} attending
-                </Typography>
-              </View>
-              <Pressable style={styles.rsvpBtn}>
+            </Pressable>
+            <View style={styles.bookWrap}>
+              <Pressable
+                style={styles.bookBtn}
+                onPress={() =>
+                  navigation.navigate('ScheduleScreen', { eventId: event.id })
+                }>
                 <Typography size={14} fFamily="interSemiBold600" color={COLORS.primaryForeground}>
-                  RSVP
+                  Book Appointment
                 </Typography>
               </Pressable>
             </View>
-          </Pressable>
+          </View>
         ))}
       </ScrollView>
     </SafeAreaWrapper>
@@ -83,7 +89,8 @@ const styles = StyleSheet.create({
     height: Sizer.vSize(144),
   },
   content: {
-    padding: Sizer.hSize(16),
+    paddingHorizontal: Sizer.hSize(16),
+    paddingTop: Sizer.hSize(16),
   },
   typeBadge: {
     alignSelf: 'flex-start',
@@ -97,8 +104,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: Sizer.vSize(8),
   },
-  rsvpBtn: {
-    marginTop: Sizer.vSize(12),
+  bookWrap: {
+    paddingHorizontal: Sizer.hSize(16),
+    paddingBottom: Sizer.hSize(16),
+    paddingTop: Sizer.vSize(12),
+  },
+  bookBtn: {
     backgroundColor: COLORS.primary,
     borderRadius: RADIUS.full,
     paddingVertical: Sizer.vSize(10),

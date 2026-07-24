@@ -456,3 +456,39 @@ export const settingsSections = [
 
 export const scheduleDays = [22, 23, 24, 25, 26, 27, 28];
 export const scheduleSlots = ['9:00 AM', '10:30 AM', '12:00 PM', '2:00 PM', '3:30 PM', '5:00 PM'];
+
+export const myAppointments = [
+  {
+    id: 'a1',
+    eventId: 'e1',
+    title: 'WINGS Summit 2026: Women in Insurance',
+    date: 'Mar 24, 2026',
+    time: '2:00 PM',
+    city: 'Chicago, IL',
+    type: 'Physical',
+    status: 'Confirmed',
+    image: postConference,
+  },
+  {
+    id: 'a2',
+    eventId: 'e2',
+    title: 'Mentorship Circle: Claims Leadership',
+    date: 'Mar 26, 2026',
+    time: '11:00 AM',
+    city: 'Virtual',
+    type: 'Virtual',
+    status: 'Confirmed',
+    image: postMentor,
+  },
+  {
+    id: 'a3',
+    eventId: 'e3',
+    title: 'Risk & Reinsurance Roundtable',
+    date: 'Apr 04, 2026',
+    time: '10:30 AM',
+    city: 'New York, NY',
+    type: 'Physical',
+    status: 'Upcoming',
+    image: postKeynote,
+  },
+];

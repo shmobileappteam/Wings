@@ -15,6 +15,7 @@ import {
   ProfileScreen,
   MenuScreen,
   SavedItemsScreen,
+  MyAppointmentsScreen,
   EventsScreen,
   EventDetailScreen,
   KnowledgeScreen,
@@ -65,6 +66,7 @@ const StackNavigator = () => {
 
       <Stack.Screen name="MenuScreen" component={MenuScreen} />
       <Stack.Screen name="SavedItemsScreen" component={SavedItemsScreen} />
+      <Stack.Screen name="MyAppointmentsScreen" component={MyAppointmentsScreen} />
       <Stack.Screen name="ProfileScreen" component={ProfileScreen} />
       <Stack.Screen name="CreatePostScreen" component={CreatePostScreen} />
       <Stack.Screen name="PostDetailScreen" component={PostDetailScreen} />

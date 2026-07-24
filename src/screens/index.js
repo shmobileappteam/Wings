@@ -16,6 +16,7 @@ import ChatDetailScreen from './Main/Messages/ChatDetailScreen';
 import ProfileScreen from './Main/Profile/ProfileScreen';
 import MenuScreen from './Main/Menu/MenuScreen';
 import SavedItemsScreen from './Main/Menu/SavedItemsScreen';
+import MyAppointmentsScreen from './Main/Menu/MyAppointmentsScreen';
 import EventsScreen from './Main/Explore/EventsScreen';
 import EventDetailScreen from './Main/Explore/EventDetailScreen';
 import KnowledgeScreen from './Main/Explore/KnowledgeScreen';
@@ -48,6 +49,7 @@ export {
   ProfileScreen,
   MenuScreen,
   SavedItemsScreen,
+  MyAppointmentsScreen,
   EventsScreen,
   EventDetailScreen,
   KnowledgeScreen,

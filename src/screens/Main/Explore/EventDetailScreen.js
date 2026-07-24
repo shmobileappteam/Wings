@@ -43,9 +43,13 @@ const EventDetailScreen = ({ route, navigation }) => {
             and mentorship matching. Light refreshments provided.
           </Typography>
 
-          <Pressable style={styles.rsvpBtn}>
+          <Pressable
+            style={styles.bookBtn}
+            onPress={() =>
+              navigation.navigate('ScheduleScreen', { eventId: event.id })
+            }>
             <Typography size={16} fFamily="interSemiBold600" color={COLORS.primaryForeground}>
-              RSVP — Going
+              Book Appointment
             </Typography>
           </Pressable>
           <Pressable style={styles.shareBtn}>
@@ -78,7 +82,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Sizer.hSize(8),
     paddingVertical: Sizer.vSize(4),
   },
-  rsvpBtn: {
+  bookBtn: {
     marginTop: Sizer.vSize(24),
     backgroundColor: COLORS.primary,
     borderRadius: RADIUS.full,
